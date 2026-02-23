@@ -368,26 +368,12 @@
 //  ⚙️  CONFIG — replace with your n8n webhook URLs
 // ════════════════════════════════════════════════
 const CONFIG = {
-  // Webhook 1: GET /hvac-get-slots?date=YYYY-MM-DD
-  // Returns: { slots: [{ time:"09:00", label:"9:00 AM", available:true }, ...] }
-  GET_SLOTS_URL:  'https://YOUR_N8N_HOST/webhook/hvac-get-slots',
-
-  // Webhook 2: POST /hvac-book-appointment
-  // Body: { name, phone, email, service, date, time, label, duration_minutes }
-  // Returns: { success: true, eventId: "..." }
-  BOOK_APPT_URL:  'https://YOUR_N8N_HOST/webhook/hvac-book-appointment',
-
-  // Webhook 3: POST /hvac-quote
-  // Body: { name, phone, email, service, notes }
-  QUOTE_URL:      'https://YOUR_N8N_HOST/webhook/hvac-quote',
-
-  // Appointment duration in minutes
-  SLOT_DURATION:  60,
-
-  // Days ahead to show in date strip
-  DAYS_AHEAD:     8,
+  GET_SLOTS_URL:  'https://n8n.srv1303744.hstgr.cloud/webhook-test/hvac-get-slots',
+  BOOK_APPT_URL:  'https://n8n.srv1303744.hstgr.cloud/webhook-test/hvac-book-appointment',
+  QUOTE_URL:      'https://n8n.srv1303744.hstgr.cloud/webhook-test/hvac-quote',
+  SLOT_DURATION:  60,   // appointment length in minutes
+  DAYS_AHEAD:     8,    // how many days to show in date picker
 };
-
 // ════════════════════════════════════════════════
 //  State
 // ════════════════════════════════════════════════
