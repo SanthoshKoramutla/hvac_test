@@ -368,12 +368,13 @@
 //  ⚙️  CONFIG — replace with your n8n webhook URLs
 // ════════════════════════════════════════════════
 const CONFIG = {
-  GET_SLOTS_URL:  'https://n8n.srv1303744.hstgr.cloud/webhook-test/hvac-request',
-  BOOK_APPT_URL:  'https://n8n.srv1303744.hstgr.cloud/webhook-test/hvac-book-appointment',
-  QUOTE_URL:      'https://n8n.srv1303744.hstgr.cloud/webhook-test/hvac-quote',
-  SLOT_DURATION:  60,   // appointment length in minutes
-  DAYS_AHEAD:     8,    // how many days to show in date picker
+  GET_SLOTS_URL:  'https://n8n.srv1303744.hstgr.cloud/webhook/hvac-slots',
+  BOOK_APPT_URL:  'https://n8n.srv1303744.hstgr.cloud/webhook/hvac-book-appointment',
+  QUOTE_URL:      'https://n8n.srv1303744.hstgr.cloud/webhook/hvac-quote',
+  SLOT_DURATION:  60,
+  DAYS_AHEAD:     8,
 };
+
 // ════════════════════════════════════════════════
 //  State
 // ════════════════════════════════════════════════
